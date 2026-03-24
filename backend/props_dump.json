@@ -1,0 +1,60 @@
+[
+  {
+    "_id": "69c10379c96c04a6972b0324",
+    "seller": "69c0ece84fa1063d962a4892",
+    "title": "BHK",
+    "description": "1 BHK falt for sell",
+    "price": 4500000,
+    "location": {
+      "city": "Noida",
+      "area": "Sec 142",
+      "pincode": ""
+    },
+    "propertyType": "Apartment",
+    "bhk": 1,
+    "bathrooms": 1,
+    "furnishingStatus": "Unfurnished",
+    "amenities": [
+      "parking",
+      "Gym",
+      "Pool area"
+    ],
+    "images": [],
+    "status": "Pending Approval",
+    "createdAt": "2026-03-23T09:10:17.940Z",
+    "updatedAt": "2026-03-23T09:10:17.940Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c111aa67efaf0e9f482f4f",
+    "seller": "69c0ece84fa1063d962a4892",
+    "title": "BHK",
+    "description": "2BHK for sell",
+    "price": 7000000,
+    "location": {
+      "city": "Noida",
+      "area": "SEC 52",
+      "pincode": ""
+    },
+    "propertyType": "Apartment",
+    "bhk": 1,
+    "bathrooms": 2,
+    "furnishingStatus": "Semi Furnished",
+    "amenities": [
+      "parking",
+      "Gym",
+      "Pool area"
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dpstorgka/image/upload/v1774260649/magicbricks_clone/nfnadypxtsmhrdso8xyt.jpg",
+        "public_id": "magicbricks_clone/nfnadypxtsmhrdso8xyt",
+        "_id": "69c111aa67efaf0e9f482f50"
+      }
+    ],
+    "status": "Pending Approval",
+    "createdAt": "2026-03-23T10:10:50.413Z",
+    "updatedAt": "2026-03-23T10:10:50.413Z",
+    "__v": 0
+  }
+]
